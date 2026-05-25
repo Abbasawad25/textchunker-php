@@ -20,7 +20,11 @@ One function that takes your text and chunk size, and returns a ready-to-use arr
 
 **4. UTF-8 Safe**
 Uses `mb_*` functions to properly handle Arabic, English, and any multibyte text without breaking characters.
-
+## A dangerous note: you must filter the data before displaying it to avoid errors and gaps
+## To display text, use and type the text number ex 
+<?php echo $parts[0] ?>
+## Note: The last item you want to display must be less than the number of items you entered. For example, if you entered 5, the last item must be 4, or it must be less than one.
+echo $parts[4];
 ## Installation
 
 Include the file in your project:
